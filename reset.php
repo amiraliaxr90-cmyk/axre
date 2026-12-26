@@ -1,0 +1,2 @@
+<section class="wrap sec"><div class="auth card"><h1 class="h-m">رمز عبور جدید</h1><form class="form" method="post" action="<?= e(url('/reset/' . $token)) ?>"><?= csrf_field() ?>
+<label>رمز جدید<input name="password" type="password" required minlength="8" autocomplete="new-password"></label><label>تکرار رمز<input name="password2" type="password" required minlength="8" autocomplete="new-password"></label><button class="btn btn-primary">ذخیره</button></form></div></section>

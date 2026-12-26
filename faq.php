@@ -1,0 +1,2 @@
+<section class="wrap sec"><nav class="crumbs"><a href="<?= e(url('/')) ?>">خانه</a><span>/</span><b>پرسش‌های متداول</b></nav><h1 class="h-l">پرسش‌های متداول</h1>
+<?php if ($items): foreach ($items as [$q, $an]): ?><details class="faq"><summary><?= e($q) ?></summary><div><?= nl2br(e($an)) ?></div></details><?php endforeach; else: echo empty_state('پرسش‌ها به‌زودی از پنل مدیریت تکمیل می‌شوند.'); endif; ?></section>

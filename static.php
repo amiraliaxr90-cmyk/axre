@@ -1,0 +1,1 @@
+<section class="wrap sec"><nav class="crumbs"><a href="<?= e(url('/')) ?>">خانه</a><span>/</span><b><?= e($p['title']) ?></b></nav><h1 class="h-l"><?= e($p['title']) ?></h1><div class="prose art-body"><?= $html ?></div><p class="mute">آخرین به‌روزرسانی: <?= e(jdate($p['updated_at'])) ?></p></section>

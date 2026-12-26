@@ -1,0 +1,1 @@
+<section class="wrap sec center"><h1><?= e(fa_num($code)) ?></h1><h2><?= e($title) ?></h2><p class="mute"><?= e($msg) ?></p><a class="btn btn-primary" href="<?= e(url('/')) ?>">بازگشت به خانه</a></section>
